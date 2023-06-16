@@ -16,6 +16,8 @@ Switched to a new branch 'AddItem'
 ```
 ## Realizar alteração no projeto
 ```
+
+
 $ git status
 On branch AddItem
 Changes not staged for commit:
@@ -77,4 +79,22 @@ $ git push --all
 Total 0 (delta 0), reused 0 (delta 0), pack-reused 0
 To https://github.com/jairosousa/mywebsite-git.git
    604facd..a29a11b  main -> main
+```
+
+# Realizando o Pull das alterações
+
+```
+$ git branch -a
+  AddItem
+* main
+  remotes/origin/AddItem
+  remotes/origin/main
+```
+
+```
+$ git pull
+Updating a29a11b..9eda863
+Fast-forward
+ index.html | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
 ```
