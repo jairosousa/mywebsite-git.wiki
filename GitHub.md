@@ -8,7 +8,7 @@ git branch -M main
 git push -u origin main
 ```
 
-## Criar Nova Branch
+# Criar Nova Branch
 
 ```
 $ git switch -c AddItem
@@ -26,7 +26,7 @@ Changes not staged for commit:
 no changes added to commit (use "git add" and/or "git commit -a")
 
 ```
-## Fazer commit
+# Fazer commit
 ```
 $ git add .
 ```
