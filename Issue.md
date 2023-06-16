@@ -2,7 +2,7 @@
 
 É criado na plataforma remota GitHub é utilizado para outros desenvolvedores indicarem algum problema no projeto e assina para quem pode resolver.
 
-## Criar Issue
+# Criar Issue
 * No seu repositório remoto do GitHub na aba *Issue* click botão *New Issue*
 
 ![newissue](https://github.com/jairosousa/mywebsite-git/assets/8229570/929b5eaf-7fb8-4a6f-a9cf-b67ad31b3a0d)
@@ -15,7 +15,7 @@
 
 ![verificarissue](https://github.com/jairosousa/mywebsite-git/assets/8229570/b03e739e-ef47-48b4-a312-e1e564b54fd8)
 
-## Encerrar Issue (Resolver o problema)
+# Encerrar Issue (Resolver o problema)
 
 * Após receber issue proceda com os metodos legais de versão: 
   
